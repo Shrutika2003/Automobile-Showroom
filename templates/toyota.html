@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toyota Car</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container">
+        <h2 class="display-4">All Toyota Cars</h2>
+        <hr>
+        <nav id="navbar-example2" class="navbar bg-body-tertiary px-3 mb-3">
+            <ul class="nav nav-pills">
+              <li class="nav-item">
+                <a class="nav-link" href="#scrollspyHeading1">Fortuner</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#scrollspyHeading2">Glanza</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#scrollspyHeading3">Innova</a>
+              </li>
+          </nav>
+          <div data-bs-spy="scroll" data-bs-target="#navbar-example2" data-bs-root-margin="0px 0px -40%" data-bs-smooth-scroll="true" class="scrollspy-example bg-body-tertiary p-3 rounded-2" tabindex="0">
+            <h4 id="scrollspyHeading1">Fortuner</h4>
+            <p>Price=3258000</p>
+            <td><img src="/static/toyota.jpg" height="500"></td>
+            <h4 id="scrollspyHeading2">Glanza</h4>
+            <p>Price=659000</p>
+            <td><img src="/static/glanza.jpg" height="500"></td>
+            <h4 id="scrollspyHeading3">Innova</h4>
+            <p>Price=1809000</p>
+            <td><img src="/static/innova.jpg" height="500"></td>
+          </div>
+    </div>
+    </body>

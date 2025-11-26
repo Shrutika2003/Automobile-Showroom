@@ -1,0 +1,7 @@
+/* styles.css */
+body {
+    background-image: url('/static/welcome-banner.jpg');
+    /* Adjust background properties as needed */
+    background-size: cover; /* or "contain" */
+    background-repeat: no-repeat;
+}

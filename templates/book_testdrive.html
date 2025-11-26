@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Test Drive</title>
+    <style>
+        body { font-family: Arial; padding: 20px; background: #f5f5f5; }
+        form { background: white; padding: 20px; width: 400px; margin: auto; border-radius: 10px; }
+        input, select, textarea {
+            width: 100%; padding: 10px; margin: 8px 0; border: 1px solid #ccc; border-radius: 5px;
+        }
+        button {
+            padding: 12px; width: 100%; border: none;
+            background: #4a47ff; color: white; border-radius: 8px; cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h2 style="text-align:center;">Book a Test Drive</h2>
+
+<form method="POST">
+    {% csrf_token %}
+    
+    <label>Your Name</label>
+    <input type="text" name="name" required>
+
+    <label>Email</label>
+    <input type="email" name="email" required>
+
+    <label>Mobile</label>
+    <input type="text" name="mobile" required>
+
+    <label>Select Car</label>
+    <select name="car_model" required>
+        <option value="Audi">Audi</option>
+        <option value="BMW">BMW</option>
+        <option value="Hyundai">Hyundai</option>
+        <option value="Honda">Honda</option>
+        <option value="Toyota">Toyota</option>
+    </select>
+
+    <label>Date</label>
+    <input type="date" name="date" required>
+
+    <label>Time</label>
+    <input type="time" name="time" required>
+
+    <label>Message</label>
+    <textarea name="message"></textarea>
+
+    <button type="submit">Book Test Drive</button>
+</form>
+
+</body>
+</html>

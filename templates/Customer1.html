@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Search</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'Theme.css' %}">
+    <style>
+
+        body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: white;
+        }
+        .container {
+        background-color: rgb(252, 251, 250);
+        padding: 60px;
+        border-radius: 18px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        width: 70%;
+        }
+
+        button {
+            background-color: #54b0dd;
+            color: white;
+            padding: 10px 200px;
+            margin: 10px 0;
+            border: none;
+            width: 100%;
+        }
+
+        .container {
+        padding: 25px 60px;
+        width: 35%;
+        background-color: white;
+        }
+
+        span.psw {
+        float: right;
+        padding-top: 16px;
+        }
+
+        /* Change styles for span and cancel button on extra small screens */
+        @media screen and (max-width: 300px) {
+        span.psw {
+            display: block;
+            float: none;
+        }
+        .cancelbtn {
+            width: 100%;
+        }
+        }
+        .h7{
+        text-align: center;}
+
+    </style> 
+</head>
+<body
+    style="margin-top: 35px;">
+   <div class="container">
+        <h5 class="display-6"><b>Search for a Customer</b></h5>
+        <hr>
+        <form action="/Custsearch1/" method="POST">
+            {% csrf_token %}
+            <td>Enter Customer Number</td>
+            <br>
+            <input type="number" name="custno" required autocomplete="off" class="form-control">
+            <td><button type="submit">Search</button></td>
+            <td></td>
+        </form>
+    </div>
+</body>
+</html>
